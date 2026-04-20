@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/splide.min.css" />
+  </head>
+  <body class="bg-black">
+    <!-- 1 section -->
+    <div class="container-lg py-5">
+      <div class="text-center py-5">
+        <div class="display-3 d-lg-block d-none text-warning fw-medium">
+          iPhone XS and iPhone <br />
+          XS Max:
+        </div>
+        <div class="h1 text-warning d-lg-none d-block fw-medium">
+          iPhone XS and iPhone <br />
+          XS Max:
+        </div>
+        <div class="p-5">
+          <img src="img/01.png" class="w-100 img-fluid" alt="" />
+        </div>
+      </div>
+    </div>
+
+    <!-- 4 section -->
+    <div class="container-lg text-white text-center py-5">
+      <div class="splide px-5" role="group" aria-label="Splide Basic HTML Example">
+        <div class="splide__track">
+          <ul class="splide__list">
+            <li class="splide__slide">
+              <div>
+                <img src="img/0301.png" class="w-75" alt="" />
+              </div>
+             <div class="h4">
+                 ipHone Xs Max
+             </div>
+             <div>
+                6.5 display1
+             </div>
+            </li>
+            <li class="splide__slide">
+              <div>
+                <img src="img/0302.png" class="w-75" alt="" />
+              </div>
+              <div class="h4">
+                 ipHone Xs Max
+             </div>
+             <div>
+                6.5 display1
+             </div>
+            </li>
+            <li class="splide__slide">
+              <div>
+                <img src="img/0303.png" class="w-75" alt="" />
+              </div>
+              <div class="h4">
+                 ipHone Xs Max
+             </div>
+             <div>
+                6.5 display1
+             </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- sonky section -->
+     <div class="container-lg">
+     <div class="row justify-content-center">
+        <div class="text-center col-lg-5 py-5">
+            <div class="display-3 fw-normal text-warning pt-5">
+                No other phone <br> is like iPhone
+            </div>
+            <div class="text-uppercase h5 text-light">
+                every decision that goes into iphone  makes it stand appart
+            </div>
+        </div>
+        <div class="row row-cols-lg-3 row-cols-2">
+            <div class="col">
+                <img src="img/0701.jpeg" class="w-100" alt="">
+            </div>
+            <div class="col">
+                <img src="img/0702.jpeg" class="w-100" alt="">
+            </div>
+            <div class="col">
+                <img src="img/0703.jpeg" class="w-100" alt="">
+            </div>
+            <div class="col">
+                <img src="img/0704.jpg" class="w-100" alt="">
+            </div>
+            <div class="col">
+                <img src="img/0705.jpeg" class="w-100" alt="">
+            </div>
+            <div class="col">
+                <img src="img/0706.jpg" class="w-100" alt="">
+            </div>
+        </div>
+     </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/splide.min.js"></script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        var splide = new Splide(".splide", {
+          type: "loop",
+          autoplay: true,
+          interval: 2e3,
+          perPage: 3,
+          perMove: 1,
+          gap: "1rem",
+          arrows: 0,
+          pagination: 0,
+          breakpoints: {
+            767: {
+              perPage: 1,
+              perMove: 1,
+            },
+          },
+        });
+        splide.mount();
+      });
+    </script>
+  </body>
+</html>
